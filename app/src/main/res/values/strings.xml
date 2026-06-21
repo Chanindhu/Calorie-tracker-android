@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HealthCareApp</string>
+    <string name="log_meal">Log Meal</string>
+    <string name="view_meals">View Meals</string>
+    <string name="food_name">Food Name</string>
+    <string name="portion_size">Portion Size</string>
+    <string name="meal_type">Meal Type</string>
+    <string name="meal_image">Meal Image</string>
+    <string name="meal_image_desc">Image of the meal</string>
+</resources>
