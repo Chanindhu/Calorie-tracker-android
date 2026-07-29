@@ -62,22 +62,20 @@ This project demonstrates Android application development using Java, XML layout
 
 ```text
 calorie-tracker-android/
-‚îú‚îÄ‚îÄ app/
-‚îÇ   ‚îú‚îÄ‚îÄ src/
-‚îÇ   ‚îÇ   ‚îú‚îÄ‚îÄ main/
-‚îÇ   ‚îÇ   ‚îÇ   ‚îú‚îÄ‚îÄ java/com/example/healthcareapp/
-‚îÇ   ‚îÇ   ‚îÇ   ‚îú‚îÄ‚îÄ res/
-‚îÇ   ‚îÇ   ‚îÇ   ‚îî‚îÄ‚îÄ AndroidManifest.xml
-‚îÇ   ‚îî‚îÄ‚îÄ build.gradle.kts
-‚îú‚îÄ‚îÄ gradle/
-‚îú‚îÄ‚îÄ build.gradle.kts
-‚îú‚îÄ‚îÄ settings.gradle.kts
-‚îú‚îÄ‚îÄ gradle.properties
-‚îú‚îÄ‚îÄ local.properties.example
-‚îú‚îÄ‚îÄ gradlew
-‚îú‚îÄ‚îÄ gradlew.bat
-‚îú‚îÄ‚îÄ .gitignore
-‚îî‚îÄ‚îÄ README.md
+|-- app/
+|   |-- src/main/
+|   |   |-- java/com/example/healthcareapp/   # Java app source
+|   |   |-- res/                              # Layouts, values, drawables, XML resources
+|   |   `-- AndroidManifest.xml               # Android app manifest
+|   |-- build.gradle.kts                      # App-level Gradle config
+|   `-- proguard-rules.pro
+|-- Screenshots/                              # Captured app screens for review
+|-- gradle/                                   # Gradle wrapper and version catalog
+|-- local.properties.example                  # API-key template, safe to commit
+|-- build.gradle.kts                          # Project-level Gradle config
+|-- settings.gradle.kts
+|-- gradlew / gradlew.bat
+`-- README.md
 ```
 
 ## API Key Setup
