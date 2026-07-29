@@ -6,6 +6,12 @@ A native Android health and nutrition tracking app built with Java and Android S
 
 This project demonstrates Android application development using Java, XML layouts, fragments, Retrofit API integration, Room Database, local storage, camera integration, and user input handling. It was originally developed as an academic mobile application development project and later cleaned, documented, and prepared for portfolio presentation.
 
+## Reviewer Quick Scan
+
+- **What it demonstrates:** native Android development, nutrition API integration, Room persistence, camera capture, local settings, and responsive layouts.
+- **Best files to inspect first:** [`Screenshots/`](Screenshots/), [`app/build.gradle.kts`](app/build.gradle.kts), and [`app/src/main/java/com/example/healthcareapp/`](app/src/main/java/com/example/healthcareapp/).
+- **How to verify it:** add an API key through `local.properties`, run the app in Android Studio, and review the included screenshots for implemented screens.
+
 ## Features
 
 - Daily calorie goal calculation based on user details
@@ -18,6 +24,23 @@ This project demonstrates Android application development using Java, XML layout
 - Total calorie tracking
 - SharedPreferences for storing user goals and calorie totals
 - Portrait and landscape layout support
+
+## Project Preview
+
+| Main screen | Meal logging | Meal detail/history |
+|---|---|---|
+| ![Calorie tracker screen](Screenshots/Screenshot_20260621_131100.png) | ![Meal logging screen](Screenshots/Screenshot_20260621_131114.png) | ![Meal detail screen](Screenshots/Screenshot_20260621_131131.png) |
+
+## Proof and Review Evidence
+
+| Evidence | Where to inspect it | What it proves |
+|---|---|---|
+| App screenshots | [`Screenshots/`](Screenshots/) | The repository includes visible proof of the Android UI. |
+| API key template | [`local.properties.example`](local.properties.example) | API configuration is documented without committing secrets. |
+| Android manifest | [`app/src/main/AndroidManifest.xml`](app/src/main/AndroidManifest.xml) | Permissions, app entry points, and Android configuration are visible. |
+| Main layouts | [`app/src/main/res/layout/`](app/src/main/res/layout/) and [`app/src/main/res/layout-land/`](app/src/main/res/layout-land/) | Portrait and landscape UI resources are included. |
+| Gradle app config | [`app/build.gradle.kts`](app/build.gradle.kts) | Dependencies such as Room, Retrofit, OkHttp, Gson, and Glide are reviewable. |
+| Source package | [`app/src/main/java/com/example/healthcareapp/`](app/src/main/java/com/example/healthcareapp/) | Meal logging, nutrition lookup, persistence, and camera logic are inspectable. |
 
 ## Tech Stack
 
@@ -39,22 +62,22 @@ This project demonstrates Android application development using Java, XML layout
 
 ```text
 calorie-tracker-android/
-├── app/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/com/example/healthcareapp/
-│   │   │   ├── res/
-│   │   │   └── AndroidManifest.xml
-│   └── build.gradle.kts
-├── gradle/
-├── build.gradle.kts
-├── settings.gradle.kts
-├── gradle.properties
-├── local.properties.example
-├── gradlew
-├── gradlew.bat
-├── .gitignore
-└── README.md
+‚îú‚îÄ‚îÄ app/
+‚îÇ   ‚îú‚îÄ‚îÄ src/
+‚îÇ   ‚îÇ   ‚îú‚îÄ‚îÄ main/
+‚îÇ   ‚îÇ   ‚îÇ   ‚îú‚îÄ‚îÄ java/com/example/healthcareapp/
+‚îÇ   ‚îÇ   ‚îÇ   ‚îú‚îÄ‚îÄ res/
+‚îÇ   ‚îÇ   ‚îÇ   ‚îî‚îÄ‚îÄ AndroidManifest.xml
+‚îÇ   ‚îî‚îÄ‚îÄ build.gradle.kts
+‚îú‚îÄ‚îÄ gradle/
+‚îú‚îÄ‚îÄ build.gradle.kts
+‚îú‚îÄ‚îÄ settings.gradle.kts
+‚îú‚îÄ‚îÄ gradle.properties
+‚îú‚îÄ‚îÄ local.properties.example
+‚îú‚îÄ‚îÄ gradlew
+‚îú‚îÄ‚îÄ gradlew.bat
+‚îú‚îÄ‚îÄ .gitignore
+‚îî‚îÄ‚îÄ README.md
 ```
 
 ## API Key Setup
@@ -96,7 +119,7 @@ Before running the project, make sure you have:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/calorie-tracker-android.git
+git clone https://github.com/Chanindhu/Calorie-tracker-android.git
 ```
 
 2. Open the project in Android Studio.
